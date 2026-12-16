@@ -8,10 +8,9 @@ Email Me 👉 ✉️ **keermanoj99@gmail.com** For Collaboration/Project or Anyt
 💬 **Ask me about:** React, JavaScript, Node.js & Web Development<br>-
 📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/manoj-keer-836913365/)<br>- 
 ⚡ **Fun fact:** I love turning ideas into real-world projects!<br>
-## 🎥 Content Creator
+## 🎥 I am a Content Creator. 😊😊
 Sharing tech knowledge, coding journeys, student experiences & development insights.<br>
-## 🌐 Socials:
-Stay updated with the latest tutorials and projects by subscribing to my YouTube channel and following on Instagram, Facebook and Twitter.
+<!--## 🌐 Socials: -->
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/manoj.keer.001.2026) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_total_editz_7.0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoj-keer-836913365) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Rajasthankaithub) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:keermanoj99@gmail.com) 
 
 <!-- Snake Game Repo View -->
