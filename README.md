@@ -1,5 +1,7 @@
-# 💫 Hi 👋, I'm Manoj Keer<br><br>**Full-Stack Developer | React.js | Node.js | AI/ML Enthusiast**<br><br>🚀 Building practical web applications and exploring modern technologies.<br><br>- 🔭 **Currently working on:** Full-Stack Projects & Creator's Maker<br>- 🌱 **Currently learning:** DSA, AI/ML & System Design<br>- 👯 **Looking to collaborate on:** Open Source & Innovative Projects<br>- 💬 **Ask me about:** React, JavaScript, Node.js & Web Development<br>- 📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/manoj-keer-836913365/)<br>- ⚡ **Fun fact:** I love turning ideas into real-world projects!<br><br>## 🎥 Content Creator<br><br>Sharing tech knowledge, coding journeys, student experiences & development insights.<br><br>
+# 💫 Hi 👋, I'm Manoj Keer<br><br>**Full-Stack Developer | React.js | Node.js | AI/ML Enthusiast**<br><br>🚀 Building practical web applications and exploring modern technologies.<br><br>- 
 Email Me 👉 ✉️ **keermanoj99@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+🔭 **Currently working on:** Full-Stack Projects & Creator's Maker<br>- 🌱 **Currently learning:** DSA, AI/ML & System Design<br>- 👯 **Looking to collaborate on:** Open Source & Innovative Projects<br>- 💬 **Ask me about:** React, JavaScript, Node.js & Web Development<br>- 📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/manoj-keer-836913365/)<br>- ⚡ **Fun fact:** I love turning ideas into real-world projects!<br><br>## 🎥 Content Creator<br><br>Sharing tech knowledge, coding journeys, student experiences & development insights.<br><br>
 
 
 ## 🌐 Socials:
